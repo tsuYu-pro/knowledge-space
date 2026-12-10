@@ -1,0 +1,32 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "knowledge-space",
+  "displayName": "Knowledge Space",
+  "version": "1.0.0",
+  "description": "Codex Space-inspired multi-space Markdown workspace for Antigravity (AGY) with Google Drive sync, block editor, Mermaid diagrams, media lightbox, video player, and one-click chat citations.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Open Knowledge Space and show me my workspace home page",
+    "Set up Google Drive cloud sync for Knowledge Space so my notes sync across devices",
+    "Search my Knowledge Space for architecture notes and open the most relevant page"
+  ],
+  "author": {
+    "name": "Tsuyu",
+    "url": "https://github.com/tsuYu-pro"
+  },
+  "homepage": "https://github.com/tsuYu-pro/knowledge-space",
+  "repository": "https://github.com/tsuYu-pro/knowledge-space",
+  "license": "MIT",
+  "keywords": [
+    "knowledge-space",
+    "space",
+    "codex-space",
+    "markdown",
+    "wiki",
+    "notes",
+    "google-drive",
+    "cloud-sync",
+    "mermaid",
+    "antigravity"
+  ]
+}

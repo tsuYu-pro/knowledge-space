@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" fill="none">
+  <defs>
+    <linearGradient id="agSpaceGrad" x1="18" y1="16" x2="110" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="55%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+    <linearGradient id="agLayerSoft" x1="22" y1="48" x2="106" y2="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#60A5FA" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0.25"/>
+    </linearGradient>
+  </defs>
+  <!-- Bottom floating plane -->
+  <path d="M22 84L64 106L106 84L64 62L22 84Z" fill="url(#agLayerSoft)" stroke="#60A5FA" stroke-width="3.5" stroke-linejoin="round"/>
+  <!-- Middle plane -->
+  <path d="M22 65L64 87L106 65L64 43L22 65Z" fill="url(#agLayerSoft)" stroke="#818CF8" stroke-width="3.5" stroke-linejoin="round"/>
+  <!-- Top vibrant page plane -->
+  <path d="M22 46L64 68L106 46L64 24L22 46Z" fill="url(#agSpaceGrad)" stroke="#E0F2FE" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Minimal document lines on top plane -->
+  <path d="M49 43L65 51.5" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M58 37L75 46" stroke="#FFFFFF" stroke-opacity="0.82" stroke-width="2.6" stroke-linecap="round"/>
+  <!-- Orbiting spark -->
+  <circle cx="98" cy="28" r="5" fill="#38BDF8"/>
+</svg>

@@ -1,0 +1,9 @@
+node_modules/
+ui/node_modules/
+server/node_modules/
+server/dist/index.html
+*.log
+.DS_Store
+Thumbs.db
+.env
+.env.*

@@ -150,5 +150,5 @@ npm test
 
 ## Author & License
 
-Crafted with care by **[Tsuyu](https://github.com/tsuYu-pro)** (梅雨).
+Crafted with care by **[t5uYu](https://github.com/tsuYu-pro)**.
 Released under the [MIT License](LICENSE).

@@ -27,7 +27,7 @@
 
 ## はじめに
 
-こんにちは、開発者の **Tsuyu（梅雨）** です。
+こんにちは、開発者の **t5uYu** です。
 **Wiki Space** は、Codex Space の軽快なドキュメント執筆・参照体験にインスパイアされ、**Antigravity (AGY)** のために制作したクロスプロジェクト対応のナレッジスペース・プラグインです。
 
 すべてのドキュメントはローカルまたはクラウドドライブ上の標準 Markdown と ASCII 名の `_assets/` フォルダとして保存されるため、ベンダーロックインがなく、ローカル並みの高速レスポンスと AI エージェントとの双方向連携を両立できます。
@@ -128,5 +128,5 @@ npm test
 
 ## 制作者・ライセンス
 
-Created by **[Tsuyu](https://github.com/tsuYu-pro)** (梅雨).
+Created by **[t5uYu](https://github.com/tsuYu-pro)**.
 [MIT License](LICENSE) のもとで公開されています。

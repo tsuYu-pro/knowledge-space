@@ -121,4 +121,4 @@ npm test
 
 ## 作者与开源协议
 
-由 **[Tsuyu](https://github.com/tsuYu-pro)**（梅雨）创作，基于 [MIT License](LICENSE) 开源。
+由 **[t5uYu](https://github.com/tsuYu-pro)** 创作，基于 [MIT License](LICENSE) 开源。

@@ -257,13 +257,13 @@ try {
       spaceId: boot.activeSpaceId,
       pagePath: createdPath,
       title: 'Architecture Notes',
-      bodyMarkdown: 'Hello Tsuyu! 日本語と中文テスト.\n',
+      bodyMarkdown: 'Hello t5uYu! 日本語と中文テスト.\n',
     },
   });
 
   const searchRes = await client.request('tools/call', {
     name: 'app_search',
-    arguments: { spaceId: boot.activeSpaceId, query: 'Tsuyu' },
+    arguments: { spaceId: boot.activeSpaceId, query: 't5uYu' },
   });
   assert.ok(searchRes.structuredContent.hits.length >= 1, 'Search should find saved page');
 

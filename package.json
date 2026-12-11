@@ -10,6 +10,6 @@
     "build": "npm run build:ui && npm run build:server",
     "test": "node scripts/test-mcp.mjs"
   },
-  "author": "Tsuyu <https://github.com/tsuYu-pro>",
+  "author": "t5uYu <https://github.com/tsuYu-pro>",
   "license": "MIT"
 }

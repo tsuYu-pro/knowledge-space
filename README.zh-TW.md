@@ -120,4 +120,4 @@ npm test
 
 ## 作者與授權條款
 
-由 **[Tsuyu](https://github.com/tsuYu-pro)**（梅雨）開發，採用 [MIT License](LICENSE) 授權釋出。
+由 **[t5uYu](https://github.com/tsuYu-pro)** 開發，採用 [MIT License](LICENSE) 授權釋出。

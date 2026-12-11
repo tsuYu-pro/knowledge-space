@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="assets/logo.svg" width="92" height="92" alt="Knowledge Space Logo" />
+  <img src="assets/logo.svg" width="92" height="92" alt="Wiki Space Logo" />
 </p>
 
-<h1 align="center">Knowledge Space</h1>
+<h1 align="center">Wiki Space</h1>
 
 <p align="center">
   <strong>Codex Space-inspired multi-space Markdown workspace for Antigravity (AGY)</strong><br/>
@@ -27,7 +27,7 @@
 
 ## Overview
 
-**Knowledge Space** brings a **Codex Space-like** cross-project knowledge base directly into **Antigravity (AGY)**. Every Space is stored as plain Markdown files and clean ASCII `_assets/` folders on your disk or synced cloud drive—giving you instant local speed, zero vendor lock-in, and seamless two-way collaboration with your AI agent.
+**Wiki Space** brings a **Codex Space-like** cross-project knowledge base directly into **Antigravity (AGY)**. Every Space is stored as plain Markdown files and clean ASCII `_assets/` folders on your disk or synced cloud drive—giving you instant local speed, zero vendor lock-in, and seamless two-way collaboration with your AI agent.
 
 ### Highlights
 
@@ -46,7 +46,7 @@
 ### Option 1: Antigravity CLI / Marketplace (Recommended)
 
 ```bash
-agy plugin install tsuYu-pro/knowledge-space
+agy plugin install tsuYu-pro/wiki-space
 ```
 
 Or install directly from the **Antigravity Plugins Manager** once published to the Marketplace.
@@ -57,10 +57,10 @@ Clone directly into your Antigravity global plugins directory:
 
 ```bash
 # macOS / Linux
-git clone https://github.com/tsuYu-pro/knowledge-space.git ~/.gemini/config/plugins/knowledge-space
+git clone https://github.com/tsuYu-pro/wiki-space.git ~/.gemini/config/plugins/wiki-space
 
 # Windows (PowerShell)
-git clone https://github.com/tsuYu-pro/knowledge-space.git "$HOME\.gemini\config\plugins\knowledge-space"
+git clone https://github.com/tsuYu-pro/wiki-space.git "$HOME\.gemini\config\plugins\wiki-space"
 ```
 
 Restart Antigravity (or reload plugins). Because `server/bundle.mjs` and `server/dist/app.html` are pre-bundled, it works out of the box with Node.js ≥ 18 and **zero `npm install`**.
@@ -69,24 +69,24 @@ Restart Antigravity (or reload plugins). Because `server/bundle.mjs` and `server
 
 ## Built-in Cloud Sync (Google Drive / OneDrive / iCloud / Dropbox)
 
-Knowledge Space stores plain Markdown + `_assets/` folders, so placing a Space inside any desktop cloud drive gives you effortless cross-device cloud sync while keeping millisecond local I/O.
+Wiki Space stores plain Markdown + `_assets/` folders, so placing a Space inside any desktop cloud drive gives you effortless cross-device cloud sync while keeping millisecond local I/O.
 
-1. Open Knowledge Space and click the **Cloud** icon in the sidebar header (or go to **Manage Spaces → Cloud Sync**).
+1. Open Wiki Space and click the **Cloud** icon in the sidebar header (or go to **Manage Spaces → Cloud Sync**).
 2. If **Google Drive for Desktop** (or OneDrive / iCloud / Dropbox) is already installed, it is detected automatically:
    - **Create Synced Space Here** — creates a new cloud-backed Space in 1 click.
    - **Scan Existing Spaces** — lists folders on your cloud drive and lets you mount existing docs/Codex Spaces in 1 click.
 3. If Google Drive Desktop is not yet installed, the **Cloud Sync** tab provides a 3-step setup guide with a direct download link, OS mount paths (`G:\My Drive` on Windows, `~/Library/CloudStorage/GoogleDrive-*/My Drive` on macOS), and proxy tips (**Google Drive Desktop follows your OS System Proxy automatically — TUN mode is not required**).
-4. You can also ask Antigravity directly: *"Help me set up Google Drive cloud sync for Knowledge Space"* to invoke the bundled `cloud-sync-setup` skill.
+4. You can also ask Antigravity directly: *"Help me set up Google Drive cloud sync for Wiki Space"* to invoke the bundled `cloud-sync-setup` skill.
 
 ---
 
 ## MCP Tools
 
-Knowledge Space exposes both Agent-callable MCP tools and internal App-only tools:
+Wiki Space exposes both Agent-callable MCP tools and internal App-only tools:
 
 | Tool | Description |
 | --- | --- |
-| `space_open` | Open the Knowledge Space interactive workbench in Antigravity's side pane (optionally targeting a specific `spaceId` and `pagePath`). |
+| `space_open` | Open the Wiki Space interactive workbench in Antigravity's side pane (optionally targeting a specific `spaceId` and `pagePath`). |
 | `space_list_spaces` | List all registered Spaces along with detected cloud drives and page counts. |
 | `space_manage_spaces` | Create, mount, rename, set default, or unregister Spaces. |
 | `space_list_pages` | Inspect the full hierarchical page/folder tree of a Space. |

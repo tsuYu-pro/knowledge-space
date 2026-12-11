@@ -108,7 +108,7 @@ const SpaceWorkbench: React.FC = () => {
   const [spaces, setSpaces] = useState<SpaceInfo[]>([]);
   const [activeSpaceId, setActiveSpaceId] = useState<string>('');
   const activeSpaceIdRef = useRef<string>('');
-  const [activeSpaceName, setActiveSpaceName] = useState<string>('Knowledge Space');
+  const [activeSpaceName, setActiveSpaceName] = useState<string>('Wiki Space');
   const [activeCloudProvider, setActiveCloudProvider] = useState<
     'google_drive' | 'onedrive' | 'icloud' | 'dropbox' | null
   >(null);
@@ -512,7 +512,7 @@ const SpaceWorkbench: React.FC = () => {
   // Connect MCP App SDK
   useEffect(() => {
     let cancelled = false;
-    const app = new App({ name: 'Knowledge Space', version: '1.0.0' }, {});
+    const app = new App({ name: 'Wiki Space', version: '1.1.0' }, {});
     appRef.current = app;
 
     const applyHostCtx = (ctx: any) => {
@@ -629,8 +629,8 @@ const SpaceWorkbench: React.FC = () => {
       if (!app || !page || !canUpdateContext) return;
       const isExcerpt = Boolean(excerpt && excerpt.trim());
       const textBody = isExcerpt
-        ? `Excerpt from Knowledge Space "${activeSpaceName}" — "${page.title}" (\`${page.pagePath}\`):\n\n> ${excerpt!.trim().replace(/\n/g, '\n> ')}`
-        : `Page from Knowledge Space "${activeSpaceName}" — "${page.title}" (\`${page.pagePath}\`, path: \`${page.absPath}\`):\n\n# ${titleDraft}\n\n${bodyDraft.slice(0, 18000)}`;
+        ? `Excerpt from Wiki Space "${activeSpaceName}" — "${page.title}" (\`${page.pagePath}\`):\n\n> ${excerpt!.trim().replace(/\n/g, '\n> ')}`
+        : `Page from Wiki Space "${activeSpaceName}" — "${page.title}" (\`${page.pagePath}\`, path: \`${page.absPath}\`):\n\n# ${titleDraft}\n\n${bodyDraft.slice(0, 18000)}`;
       const label = isExcerpt ? `${t('cite')}: ${page.title}` : `Space: ${page.title}`;
       try {
         await app.updateModelContext({
@@ -655,7 +655,7 @@ const SpaceWorkbench: React.FC = () => {
       const app = appRef.current;
       if (!app || !page || !canUpdateContext) return;
       const kindLabel = item.kind === 'video' ? 'Video' : item.kind === 'mermaid' ? 'Diagram' : 'Image';
-      const textBody = `${kindLabel} reference from Knowledge Space "${activeSpaceName}" — "${page.title}" (\`${page.pagePath}\`):\n- Title: ${item.title}${item.rawSrc ? `\n- Relative path: \`${item.rawSrc}\`` : ''}${item.note ? `\n- Note: ${item.note}` : ''}`;
+      const textBody = `${kindLabel} reference from Wiki Space "${activeSpaceName}" — "${page.title}" (\`${page.pagePath}\`):\n- Title: ${item.title}${item.rawSrc ? `\n- Relative path: \`${item.rawSrc}\`` : ''}${item.note ? `\n- Note: ${item.note}` : ''}`;
       try {
         await app.updateModelContext({
           content: [
@@ -681,19 +681,19 @@ const SpaceWorkbench: React.FC = () => {
       const msg =
         lang === 'ja'
           ? excerpt?.trim()
-            ? `Knowledge Space「${activeSpaceName}」のページ「${page.title}」（\`${page.pagePath}\`）の以下の内容について分析または改善案をください：\n\n> ${excerpt.trim().replace(/\n/g, '\n> ')}`
-            : `Knowledge Space「${activeSpaceName}」のページ「${page.title}」（\`${page.pagePath}\`）を踏まえて議論したいです。`
+            ? `Wiki Space「${activeSpaceName}」のページ「${page.title}」（\`${page.pagePath}\`）の以下の内容について分析または改善案をください：\n\n> ${excerpt.trim().replace(/\n/g, '\n> ')}`
+            : `Wiki Space「${activeSpaceName}」のページ「${page.title}」（\`${page.pagePath}\`）を踏まえて議論したいです。`
           : lang === 'zh-CN'
             ? excerpt?.trim()
-              ? `关于 Knowledge Space「${activeSpaceName}」页面《${page.title}》（\`${page.pagePath}\`）中的这段内容，请帮我分析或给出修改建议：\n\n> ${excerpt.trim().replace(/\n/g, '\n> ')}`
-              : `请结合 Knowledge Space「${activeSpaceName}」中的页面《${page.title}》（\`${page.pagePath}\`）和我继续讨论。`
+              ? `关于 Wiki Space「${activeSpaceName}」页面《${page.title}》（\`${page.pagePath}\`）中的这段内容，请帮我分析或给出修改建议：\n\n> ${excerpt.trim().replace(/\n/g, '\n> ')}`
+              : `请结合 Wiki Space「${activeSpaceName}」中的页面《${page.title}》（\`${page.pagePath}\`）和我继续讨论。`
             : lang === 'zh-TW'
               ? excerpt?.trim()
-                ? `關於 Knowledge Space「${activeSpaceName}」頁面《${page.title}》（\`${page.pagePath}\`）中的這段內容，請幫我分析或提供修改建議：\n\n> ${excerpt.trim().replace(/\n/g, '\n> ')}`
-                : `請結合 Knowledge Space「${activeSpaceName}」中的頁面《${page.title}》（\`${page.pagePath}\`）與我繼續討論。`
+                ? `關於 Wiki Space「${activeSpaceName}」頁面《${page.title}》（\`${page.pagePath}\`）中的這段內容，請幫我分析或提供修改建議：\n\n> ${excerpt.trim().replace(/\n/g, '\n> ')}`
+                : `請結合 Wiki Space「${activeSpaceName}」中的頁面《${page.title}》（\`${page.pagePath}\`）與我繼續討論。`
               : excerpt?.trim()
-                ? `Regarding this excerpt from Knowledge Space "${activeSpaceName}" — "${page.title}" (\`${page.pagePath}\`), please analyze or suggest improvements:\n\n> ${excerpt.trim().replace(/\n/g, '\n> ')}`
-                : `Let's discuss the page "${page.title}" (\`${page.pagePath}\`) from Knowledge Space "${activeSpaceName}".`;
+                ? `Regarding this excerpt from Wiki Space "${activeSpaceName}" — "${page.title}" (\`${page.pagePath}\`), please analyze or suggest improvements:\n\n> ${excerpt.trim().replace(/\n/g, '\n> ')}`
+                : `Let's discuss the page "${page.title}" (\`${page.pagePath}\`) from Wiki Space "${activeSpaceName}".`;
       try {
         await app.sendMessage({
           role: 'user',
@@ -965,7 +965,7 @@ const SpaceWorkbench: React.FC = () => {
           content: [
             {
               type: 'text',
-              text: `Page from Knowledge Space "${activeSpaceName}" — "${p.title}" (\`${p.pagePath}\`, path: \`${p.absPath}\`):\n\n# ${p.title}\n\n${(p.body || '').slice(0, 18000)}`,
+              text: `Page from Wiki Space "${activeSpaceName}" — "${p.title}" (\`${p.pagePath}\`, path: \`${p.absPath}\`):\n\n# ${p.title}\n\n${(p.body || '').slice(0, 18000)}`,
               _meta: { 'com.google.antigravity/ui': { label: `Space: ${p.title}` } },
             } as any,
           ],

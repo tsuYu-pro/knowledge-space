@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="assets/logo.svg" width="92" height="92" alt="Knowledge Space Logo" />
+  <img src="assets/logo.svg" width="92" height="92" alt="Wiki Space Logo" />
 </p>
 
-<h1 align="center">Knowledge Space</h1>
+<h1 align="center">Wiki Space</h1>
 
 <p align="center">
   <strong>对标 Codex Space 体验的 Antigravity (AGY) 跨项目资料空间插件</strong><br/>
@@ -27,7 +27,7 @@
 
 ## 简介
 
-**Knowledge Space** 为 **Antigravity (AGY)** 带来对标 **Codex Space** 的跨项目多资料空间工作台。所有文档均以标准 Markdown 和纯 ASCII 路径 `_assets/` 文件夹形式存储，兼顾本地毫秒级读写、云盘多端同步与 AI Agent 同屏双向联动。
+**Wiki Space** 为 **Antigravity (AGY)** 带来对标 **Codex Space** 的跨项目多资料空间工作台。所有文档均以标准 Markdown 和纯 ASCII 路径 `_assets/` 文件夹形式存储，兼顾本地毫秒级读写、云盘多端同步与 AI Agent 同屏双向联动。
 
 ### 核心特性
 
@@ -46,19 +46,19 @@
 ### 方式一：通过 Antigravity CLI / 插件市场安装（推荐）
 
 ```bash
-agy plugin install tsuYu-pro/knowledge-space
+agy plugin install tsuYu-pro/wiki-space
 ```
 
-或上架后直接在 Antigravity 的 **Plugins Manager** 中搜索 `Knowledge Space` 一键安装。
+或上架后直接在 Antigravity 的 **Plugins Manager** 中搜索 `Wiki Space` 一键安装。
 
 ### 方式二：手动克隆到全局插件目录
 
 ```bash
 # macOS / Linux
-git clone https://github.com/tsuYu-pro/knowledge-space.git ~/.gemini/config/plugins/knowledge-space
+git clone https://github.com/tsuYu-pro/wiki-space.git ~/.gemini/config/plugins/wiki-space
 
 # Windows (PowerShell)
-git clone https://github.com/tsuYu-pro/knowledge-space.git "$HOME\.gemini\config\plugins\knowledge-space"
+git clone https://github.com/tsuYu-pro/wiki-space.git "$HOME\.gemini\config\plugins\wiki-space"
 ```
 
 重启 Antigravity（或重新加载插件）即可使用（仅需 Node.js ≥ 18，无需 `npm install`）。
@@ -67,13 +67,13 @@ git clone https://github.com/tsuYu-pro/knowledge-space.git "$HOME\.gemini\config
 
 ## 内置云端同步（Google Drive / OneDrive / iCloud / Dropbox）
 
-1. 打开 Knowledge Space，点击左侧栏顶部的 **云朵图标**（或进入 **资料空间管理 → 云端同步** 标签页）。
+1. 打开 Wiki Space，点击左侧栏顶部的 **云朵图标**（或进入 **资料空间管理 → 云端同步** 标签页）。
 2. 若本机已安装 **Google Drive 桌面版**（或 OneDrive / iCloud / Dropbox），界面会自动识别挂载盘符：
    - **在此云盘新建同步空间**：一键创建并开启云端自动双向同步。
    - **扫描云盘已有空间**：扫描云盘子目录中的已有笔记 / Codex Space，一键挂载。
 3. 若尚未安装 Google Drive 桌面版，向导提供 3 步引导、官方下载入口与网络提示：
    - 💡 **代理提示**：Google Drive 桌面版自动跟随操作系统「系统代理」，无需开启全局 TUN 模式即可流畅同步。
-4. 也可以直接在对话里对 Agent 说「帮我配置 Knowledge Space 的 Google Drive 同步」，自动触发内置 `cloud-sync-setup` 技能协助排查与挂载。
+4. 也可以直接在对话里对 Agent 说「帮我配置 Wiki Space 的 Google Drive 同步」，自动触发内置 `cloud-sync-setup` 技能协助排查与挂载。
 
 ---
 
@@ -81,7 +81,7 @@ git clone https://github.com/tsuYu-pro/knowledge-space.git "$HOME\.gemini\config
 
 | 工具名 | 说明 |
 | --- | --- |
-| `space_open` | 在侧边栏打开 Knowledge Space 工作台（可指定 `spaceId` 与 `pagePath` 同屏定位）。 |
+| `space_open` | 在侧边栏打开 Wiki Space 工作台（可指定 `spaceId` 与 `pagePath` 同屏定位）。 |
 | `space_list_spaces` | 列出全部已挂载的资料空间及检测到的云端同步盘。 |
 | `space_manage_spaces` | 新建、挂载、重命名、设为默认或移除资料空间。 |
 | `space_list_pages` | 获取指定空间的完整目录与页面树。 |

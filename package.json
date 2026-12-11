@@ -1,6 +1,6 @@
 {
-  "name": "knowledge-space",
-  "version": "1.0.0",
+  "name": "wiki-space",
+  "version": "1.1.0",
   "description": "Codex Space-inspired multi-space Markdown workspace plugin for Antigravity (AGY) with Google Drive sync, Mermaid diagrams, media lightbox, video player, and 4-language UI.",
   "private": true,
   "type": "module",

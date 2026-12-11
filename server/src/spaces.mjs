@@ -819,9 +819,9 @@ export class SpaceRegistry {
     if (!fs.existsSync(welcome)) {
       fs.writeFileSync(
         welcome,
-        `# Welcome to Knowledge Space
+        `# Welcome to Wiki Space
 
-**Knowledge Space** is a Codex Space-inspired multi-space Markdown workspace built for **Antigravity (AGY)**.
+**Wiki Space** is a Codex Space-inspired multi-space Markdown workspace built for **Antigravity (AGY)**.
 
 > [!TIP]
 > **Cloud Sync Ready**: Click the Space switcher at the top-left → **Cloud Sync** to connect **Google Drive**, **OneDrive**, **iCloud Drive**, or **Dropbox** so your notes sync across all your devices automatically.
@@ -836,7 +836,7 @@ export class SpaceRegistry {
 
 \`\`\`mermaid
 flowchart LR
-  A[Local / Cloud Folder] --> B[Knowledge Space MCP]
+  A[Local / Cloud Folder] --> B[Wiki Space MCP]
   B --> C[Web Block Editor & Lightbox]
   B --> D[Antigravity Agent Tools]
   C <--> D

@@ -2,19 +2,19 @@
 name: cloud-sync-setup
 description: >-
   Set up automatic cloud sync (Google Drive Desktop, OneDrive, iCloud Drive,
-  or Dropbox) for Knowledge Space, scan existing cloud-synced Spaces on a new
+  or Dropbox) for Wiki Space, scan existing cloud-synced Spaces on a new
   machine, or import Markdown vaults from Codex Space, Obsidian, or Notion.
   Use when the user asks to configure Google Drive sync, sync notes across
   devices, migrate a knowledge base, or troubleshoot Drive mount/proxy issues.
 ---
 
-# Knowledge Space — Cloud Sync & Migration Setup
+# Wiki Space — Cloud Sync & Migration Setup
 
-Knowledge Space stores every Space as plain, portable Markdown files and
+Wiki Space stores every Space as plain, portable Markdown files and
 `_assets/` media folders on disk. Mounting a folder inside **Google Drive
 Desktop** (or OneDrive, iCloud Drive, or Dropbox) gives instant, zero-vendor-lock-in
 cross-device cloud sync while keeping local reads at millisecond speed via
-Knowledge Space's persistent index cache.
+Wiki Space's persistent index cache.
 
 ## Step 1: Detect Existing Cloud Drives
 
@@ -24,7 +24,7 @@ Knowledge Space's persistent index cache.
 2. If a Google Drive (or preferred cloud drive) is already mounted:
    - **To mount an existing Space from another device**: inspect subdirectories
      under the detected cloud root (or tell the user to click **Space Manager →
-     Cloud Sync → Scan Cloud Drive** in the Knowledge Space UI), then call
+     Cloud Sync → Scan Cloud Drive** in the Wiki Space UI), then call
      `space_manage_spaces` with `action: "add"`.
    - **To create a brand-new cloud-synced Space**: call `space_manage_spaces`
      with `action: "create"`, `name`, and `rootPath: "<cloudRoot>/<SpaceName>"`.
@@ -41,7 +41,7 @@ If `cloudDrives` contains no Google Drive mount:
      `G:\我的雲端硬碟` / `G:\マイドライブ`).
    - **macOS**: mounts under `~/Library/CloudStorage/GoogleDrive-<account>/My Drive`.
 2. **Sync mode recommendation**:
-   - **Stream files** works out of the box (Knowledge Space caches the page tree
+   - **Stream files** works out of the box (Wiki Space caches the page tree
      and search index locally, and lazy-loads media on demand).
    - Optionally mark the Space folder **"Available offline"** in Google Drive for
      instant offline access to large images and videos.
@@ -49,7 +49,7 @@ If `cloudDrives` contains no Google Drive mount:
    - Google Drive for Desktop automatically respects the **OS System Proxy**
      (HTTP/HTTPS proxy). Users behind a proxy do **not** need TUN/VPN mode once
      System Proxy is enabled.
-4. After sign-in completes, click **Re-scan Cloud Drives** inside Knowledge Space
+4. After sign-in completes, click **Re-scan Cloud Drives** inside Wiki Space
    (**Space Manager → Cloud Sync**) or re-run `space_list_spaces` to verify the
    mount immediately — no Antigravity restart required.
 

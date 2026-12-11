@@ -54,8 +54,8 @@ assert.ok(Array.isArray(pluginJson.suggestedPrompts) && pluginJson.suggestedProm
 assert.ok(fs.existsSync(path.join(repoRoot, pluginJson.logo)), 'logo file must exist');
 
 const mcpCfg = JSON.parse(fs.readFileSync(path.join(repoRoot, 'mcp_config.json'), 'utf8'));
-const serverCfg = mcpCfg.mcpServers?.knowledge_space;
-assert.ok(serverCfg, 'mcp_config.json must define mcpServers.knowledge_space');
+const serverCfg = mcpCfg.mcpServers?.wiki_space;
+assert.ok(serverCfg, 'mcp_config.json must define mcpServers.wiki_space');
 assert.ok(
   serverCfg.args.includes('${PLUGIN_ROOT}/server/bundle.mjs'),
   'mcp_config.json must invoke ${PLUGIN_ROOT}/server/bundle.mjs',
@@ -201,11 +201,11 @@ try {
     capabilities: {},
     clientInfo: { name: 'ks-smoke-test', version: '1.0.0' },
   });
-  assert.equal(initRes.serverInfo.name, 'knowledge-space');
+  assert.equal(initRes.serverInfo.name, 'wiki-space');
   client.notify('notifications/initialized');
 
   // Read MCP App UI resource
-  const resRead = await client.request('resources/read', { uri: 'ui://knowledge-space/app.html' });
+  const resRead = await client.request('resources/read', { uri: 'ui://wiki-space/app.html' });
   assert.ok(resRead.contents[0].text.includes('<div id="root">'));
 
   // Verify tools list

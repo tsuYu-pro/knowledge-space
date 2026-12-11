@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="assets/logo.svg" width="92" height="92" alt="Knowledge Space Logo" />
+  <img src="assets/logo.svg" width="92" height="92" alt="Wiki Space Logo" />
 </p>
 
-<h1 align="center">Knowledge Space</h1>
+<h1 align="center">Wiki Space</h1>
 
 <p align="center">
   <strong>靈感源自 Codex Space 的 Antigravity (AGY) 跨專案資料空間外掛</strong><br/>
@@ -27,7 +27,7 @@
 
 ## 簡介
 
-**Knowledge Space** 為 **Antigravity (AGY)** 帶來媲美 **Codex Space** 的跨專案多資料空間工作台。所有筆記均以標準 Markdown 與純 ASCII 路徑的 `_assets/` 資料夾儲存，兼具本機毫秒級讀取速度、多裝置雲端同步與 AI Agent 即時聯動體驗。
+**Wiki Space** 為 **Antigravity (AGY)** 帶來媲美 **Codex Space** 的跨專案多資料空間工作台。所有筆記均以標準 Markdown 與純 ASCII 路徑的 `_assets/` 資料夾儲存，兼具本機毫秒級讀取速度、多裝置雲端同步與 AI Agent 即時聯動體驗。
 
 ### 核心亮點
 
@@ -46,7 +46,7 @@
 ### 方式一：透過 Antigravity CLI / 外掛市集安裝（推薦）
 
 ```bash
-agy plugin install tsuYu-pro/knowledge-space
+agy plugin install tsuYu-pro/wiki-space
 ```
 
 或於 Antigravity 的 **Plugins Manager** 中直接搜尋安裝。
@@ -55,10 +55,10 @@ agy plugin install tsuYu-pro/knowledge-space
 
 ```bash
 # macOS / Linux
-git clone https://github.com/tsuYu-pro/knowledge-space.git ~/.gemini/config/plugins/knowledge-space
+git clone https://github.com/tsuYu-pro/wiki-space.git ~/.gemini/config/plugins/wiki-space
 
 # Windows (PowerShell)
-git clone https://github.com/tsuYu-pro/knowledge-space.git "$HOME\.gemini\config\plugins\knowledge-space"
+git clone https://github.com/tsuYu-pro/wiki-space.git "$HOME\.gemini\config\plugins\wiki-space"
 ```
 
 重新啟動 Antigravity（或重新載入外掛）即可使用（僅需 Node.js ≥ 18，無須 `npm install`）。
@@ -67,7 +67,7 @@ git clone https://github.com/tsuYu-pro/knowledge-space.git "$HOME\.gemini\config
 
 ## 內建雲端同步（Google Drive / OneDrive / iCloud / Dropbox）
 
-1. 開啟 Knowledge Space，點擊左側欄頂端的 **雲端圖示**（或進入 **資料空間管理 → 雲端同步** 分頁）。
+1. 開啟 Wiki Space，點擊左側欄頂端的 **雲端圖示**（或進入 **資料空間管理 → 雲端同步** 分頁）。
 2. 若已安裝 **Google Drive 電腦版**（或 OneDrive / iCloud / Dropbox），將自動偵測同步路徑：
    - **在此雲端建立同步空間** — 一鍵建立並自動跨裝置雙向同步。
    - **掃描現有雲端空間** — 自動列出雲端內的筆記／Codex Space 資料夾，一鍵掛載。
@@ -80,7 +80,7 @@ git clone https://github.com/tsuYu-pro/knowledge-space.git "$HOME\.gemini\config
 
 | 工具名稱 | 功能說明 |
 | --- | --- |
-| `space_open` | 於側邊欄開啟 Knowledge Space 工作台（可指定 `spaceId` 與 `pagePath`）。 |
+| `space_open` | 於側邊欄開啟 Wiki Space 工作台（可指定 `spaceId` 與 `pagePath`）。 |
 | `space_list_spaces` | 列出全部已掛載的資料空間與偵測到的雲端硬碟。 |
 | `space_manage_spaces` | 新增、掛載、重新命名、設為預設或移除資料空間。 |
 | `space_list_pages` | 取得空間內完整的目錄與頁面樹狀結構。 |

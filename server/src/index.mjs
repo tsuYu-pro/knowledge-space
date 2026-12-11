@@ -43,18 +43,18 @@ function parseArg(flag, fallback) {
 const DATA_DIR = parseArg(
   '--data-dir',
   process.env.PLUGIN_DATA ||
-    process.env.KNOWLEDGE_SPACE_DATA_DIR ||
-    path.join(os.homedir(), '.gemini', 'antigravity', 'plugin_data', 'knowledge-space'),
+    process.env.WIKI_SPACE_DATA_DIR ||
+    path.join(os.homedir(), '.gemini', 'antigravity', 'plugin_data', 'wiki-space'),
 );
 const defaultAppHtml = fs.existsSync(path.join(__dirname, 'dist', 'app.html'))
   ? path.join(__dirname, 'dist', 'app.html')
   : path.join(__dirname, '..', 'dist', 'app.html');
 const APP_HTML_PATH = parseArg(
   '--app-html',
-  process.env.KNOWLEDGE_SPACE_APP_HTML || defaultAppHtml,
+  process.env.WIKI_SPACE_APP_HTML || defaultAppHtml,
 );
 
-const APP_URI = 'ui://knowledge-space/app.html';
+const APP_URI = 'ui://wiki-space/app.html';
 const registry = new SpaceRegistry(DATA_DIR);
 
 let cachedHtml = null;
@@ -68,7 +68,7 @@ function readAppHtml() {
     }
     return cachedHtml;
   }
-  return `<!doctype html><html><body style="font-family:sans-serif;padding:24px;"><h2>Antigravity Space UI bundle missing</h2><p>Expected: ${APP_HTML_PATH}</p></body></html>`;
+  return `<!doctype html><html><body style="font-family:sans-serif;padding:24px;"><h2>Wiki Space UI bundle missing</h2><p>Expected: ${APP_HTML_PATH}</p></body></html>`;
 }
 
 function findFirstPageNode(nodes) {
@@ -152,9 +152,9 @@ const TOOLS = [
   // 1. Primary UI entrypoint (side panel + left sidebar full-page + model-callable!)
   {
     name: 'space_open',
-    title: 'Knowledge Space',
+    title: 'Wiki Space',
     description:
-      'Open Knowledge Space in the side panel (or jump directly to a specific space and page so the user can view, edit, and cite Markdown docs, diagrams, screenshots, and videos beside the conversation).',
+      'Open Wiki Space in the side panel (or jump directly to a specific space and page so the user can view, edit, and cite Markdown docs, diagrams, screenshots, and videos beside the conversation).',
     inputSchema: {
       type: 'object',
       properties: {
@@ -176,8 +176,8 @@ const TOOLS = [
       ui: { resourceUri: APP_URI },
       'com.google.antigravity/ui': {
         entrypoints: [
-          { type: 'aux_pane', title: 'Knowledge Space' },
-          { type: 'global', title: 'Knowledge Space' },
+          { type: 'aux_pane', title: 'Wiki Space' },
+          { type: 'global', title: 'Wiki Space' },
         ],
       },
     },
@@ -551,7 +551,7 @@ function formatTreeText(nodes, depth = 0) {
 }
 
 const server = new Server(
-  { name: 'knowledge-space', version: '1.0.0' },
+  { name: 'wiki-space', version: '1.1.0' },
   { capabilities: { tools: {}, resources: {} } },
 );
 
@@ -559,7 +559,7 @@ server.setRequestHandler(ListResourcesRequestSchema, async () => ({
   resources: [
     {
       uri: APP_URI,
-      name: 'Knowledge Space App',
+      name: 'Wiki Space App',
       description: 'Codex Space-inspired multi-space Markdown workspace with cloud sync wizard, media lightbox, video player, and Mermaid diagrams.',
       mimeType: 'text/html;profile=mcp-app',
       _meta: {
@@ -613,8 +613,8 @@ server.setRequestHandler(CallToolRequestSchema, async (request) => {
           }
         : null;
       const summary = safePage
-        ? `Opened Knowledge Space "${payload.activeSpaceName}" at "${safePage.title}" (${safePage.pagePath}).`
-        : `Opened Knowledge Space "${payload.activeSpaceName}" (${payload.pageCount} pages).`;
+        ? `Opened Wiki Space "${payload.activeSpaceName}" at "${safePage.title}" (${safePage.pagePath}).`
+        : `Opened Wiki Space "${payload.activeSpaceName}" (${payload.pageCount} pages).`;
       return {
         content: [{ type: 'text', text: summary }],
         structuredContent: {

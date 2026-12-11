@@ -18,7 +18,7 @@ export function resolveLang(pref?: LangPref): LangCode {
 }
 
 const EN = {
-  appName: 'Knowledge Space',
+  appName: 'Wiki Space',
   toggleSidebar: 'Toggle sidebar (Ctrl+\\)',
   back: 'Back (Alt+←)',
   forward: 'Forward (Alt+→)',
@@ -130,7 +130,7 @@ const EN = {
   createAndOpen: 'Create & Open',
   mountAndOpen: 'Mount & Open',
   // Cloud Sync Tab
-  cloudIntro: 'Knowledge Space stores plain Markdown & _assets folders. Putting a Space inside Google Drive Desktop (or OneDrive / iCloud / Dropbox) gives effortless cross-device cloud sync.',
+  cloudIntro: 'Wiki Space stores plain Markdown & _assets folders. Putting a Space inside Google Drive Desktop (or OneDrive / iCloud / Dropbox) gives effortless cross-device cloud sync.',
   cloudDetectedTitle: 'Detected Cloud Drives',
   cloudConnected: 'Connected',
   cloudCreateHere: 'Create Synced Space Here',
@@ -264,7 +264,7 @@ const EN = {
 type Dict = typeof EN;
 
 const JA: Dict = {
-  appName: 'Knowledge Space',
+  appName: 'Wiki Space',
   toggleSidebar: 'サイドバー切替 (Ctrl+\\)',
   back: '戻る (Alt+←)',
   forward: '進む (Alt+→)',
@@ -371,7 +371,7 @@ const JA: Dict = {
   backBtn: '戻る',
   createAndOpen: '作成して開く',
   mountAndOpen: '追加して開く',
-  cloudIntro: 'Knowledge Space は標準の Markdown と _assets フォルダでデータを保存します。Google Drive デスクトップ（または OneDrive / iCloud / Dropbox）配下に置くだけで、複数端末間の自動同期が実現できます。',
+  cloudIntro: 'Wiki Space は標準の Markdown と _assets フォルダでデータを保存します。Google Drive デスクトップ（または OneDrive / iCloud / Dropbox）配下に置くだけで、複数端末間の自動同期が実現できます。',
   cloudDetectedTitle: '検出されたクラウドドライブ',
   cloudConnected: '接続済み',
   cloudCreateHere: 'ここに同期スペースを作成',
@@ -499,7 +499,7 @@ const JA: Dict = {
 };
 
 const ZH_CN: Dict = {
-  appName: 'Knowledge Space',
+  appName: 'Wiki Space',
   toggleSidebar: '切换目录树 (Ctrl+\\)',
   back: '后退 (Alt+←)',
   forward: '前进 (Alt+→)',
@@ -606,7 +606,7 @@ const ZH_CN: Dict = {
   backBtn: '返回',
   createAndOpen: '创建并打开',
   mountAndOpen: '挂载并打开',
-  cloudIntro: 'Knowledge Space 以标准 Markdown 与 _assets 目录存储数据。只需将空间目录建在 Google Drive 桌面版（或 OneDrive / iCloud / Dropbox）同步盘内，即可实现多设备云端同步，且兼顾本地毫秒级读写性能。',
+  cloudIntro: 'Wiki Space 以标准 Markdown 与 _assets 目录存储数据。只需将空间目录建在 Google Drive 桌面版（或 OneDrive / iCloud / Dropbox）同步盘内，即可实现多设备云端同步，且兼顾本地毫秒级读写性能。',
   cloudDetectedTitle: '已检测到的云端同步盘',
   cloudConnected: '已就绪',
   cloudCreateHere: '在此云盘新建同步空间',
@@ -734,7 +734,7 @@ const ZH_CN: Dict = {
 };
 
 const ZH_TW: Dict = {
-  appName: 'Knowledge Space',
+  appName: 'Wiki Space',
   toggleSidebar: '切換側邊欄 (Ctrl+\\)',
   back: '上一頁 (Alt+←)',
   forward: '下一頁 (Alt+→)',
@@ -841,7 +841,7 @@ const ZH_TW: Dict = {
   backBtn: '返回',
   createAndOpen: '建立並開啟',
   mountAndOpen: '掛載並開啟',
-  cloudIntro: 'Knowledge Space 以純 Markdown 與 _assets 資料夾儲存資料。只需將空間建立於 Google Drive 電腦版（或 OneDrive / iCloud / Dropbox）同步資料夾中，即可實現跨裝置自動同步與本機毫秒級讀取。',
+  cloudIntro: 'Wiki Space 以純 Markdown 與 _assets 資料夾儲存資料。只需將空間建立於 Google Drive 電腦版（或 OneDrive / iCloud / Dropbox）同步資料夾中，即可實現跨裝置自動同步與本機毫秒級讀取。',
   cloudDetectedTitle: '已偵測到的雲端同步硬碟',
   cloudConnected: '已連線',
   cloudCreateHere: '在此雲端建立同步空間',

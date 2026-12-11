@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "knowledge_space": {
+    "wiki_space": {
       "command": "node",
       "args": [
         "${PLUGIN_ROOT}/server/bundle.mjs",

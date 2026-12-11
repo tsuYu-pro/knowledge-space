@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="assets/logo.svg" width="92" height="92" alt="Knowledge Space Logo" />
+  <img src="assets/logo.svg" width="92" height="92" alt="Wiki Space Logo" />
 </p>
 
-<h1 align="center">Knowledge Space</h1>
+<h1 align="center">Wiki Space</h1>
 
 <p align="center">
   <strong>Codex Space にインスパイアされた、Antigravity (AGY) 向けマルチスペース・ナレッジワークスペース</strong><br/>
@@ -28,7 +28,7 @@
 ## はじめに
 
 こんにちは、開発者の **Tsuyu（梅雨）** です。
-**Knowledge Space** は、Codex Space の軽快なドキュメント執筆・参照体験にインスパイアされ、**Antigravity (AGY)** のために制作したクロスプロジェクト対応のナレッジスペース・プラグインです。
+**Wiki Space** は、Codex Space の軽快なドキュメント執筆・参照体験にインスパイアされ、**Antigravity (AGY)** のために制作したクロスプロジェクト対応のナレッジスペース・プラグインです。
 
 すべてのドキュメントはローカルまたはクラウドドライブ上の標準 Markdown と ASCII 名の `_assets/` フォルダとして保存されるため、ベンダーロックインがなく、ローカル並みの高速レスポンスと AI エージェントとの双方向連携を両立できます。
 
@@ -49,7 +49,7 @@
 ### 方法 1：Antigravity CLI / Marketplace（推奨）
 
 ```bash
-agy plugin install tsuYu-pro/knowledge-space
+agy plugin install tsuYu-pro/wiki-space
 ```
 
 または Antigravity の **Plugins Manager** から検索して追加してください。
@@ -60,10 +60,10 @@ Antigravity のグローバル・プラグインディレクトリへ直接ク�
 
 ```bash
 # macOS / Linux
-git clone https://github.com/tsuYu-pro/knowledge-space.git ~/.gemini/config/plugins/knowledge-space
+git clone https://github.com/tsuYu-pro/wiki-space.git ~/.gemini/config/plugins/wiki-space
 
 # Windows (PowerShell)
-git clone https://github.com/tsuYu-pro/knowledge-space.git "$HOME\.gemini\config\plugins\knowledge-space"
+git clone https://github.com/tsuYu-pro/wiki-space.git "$HOME\.gemini\config\plugins\wiki-space"
 ```
 
 Antigravity を再起動（またはプラグインを再読み込み）するだけで利用開始できます（Node.js 18 以上対応、`npm install` 不要）。
@@ -72,7 +72,7 @@ Antigravity を再起動（またはプラグインを再読み込み）する�
 
 ## クラウド同期（Google Drive / OneDrive / iCloud / Dropbox）
 
-Knowledge Space のデータは純粋な Markdown＋`_assets/` フォルダ構成のため、デスクトップ同期ドライブ内に配置するだけで複数端末間の自動同期が完結します。
+Wiki Space のデータは純粋な Markdown＋`_assets/` フォルダ構成のため、デスクトップ同期ドライブ内に配置するだけで複数端末間の自動同期が完結します。
 
 1. サイドバー上部の **クラウドアイコン**（または **スペース管理 → クラウド同期** タブ）を開きます。
 2. **Google Drive パソコン版**（または OneDrive / iCloud / Dropbox）が検出されている場合：
@@ -88,7 +88,7 @@ Knowledge Space のデータは純粋な Markdown＋`_assets/` フォルダ構�
 
 | ツール名 | 役割 |
 | --- | --- |
-| `space_open` | サイドペインで Knowledge Space を開く（`spaceId` / `pagePath` で指定ページへ即遷移）。 |
+| `space_open` | サイドペインで Wiki Space を開く（`spaceId` / `pagePath` で指定ページへ即遷移）。 |
 | `space_list_spaces` | 登録済みスペース一覧と検出済みクラウドドライブ情報を取得。 |
 | `space_manage_spaces` | スペースの新規作成・既存フォルダ追加・名前変更・既定設定・登録解除。 |
 | `space_list_pages` | スペース内のディレクトリ・ページツリーを取得。 |
